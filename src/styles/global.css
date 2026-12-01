@@ -1,0 +1,265 @@
+
+/* ========================================
+   1. NORMALIZACIÓN DE ESTILOS
+   ======================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ========================================
+   2. TIPOGRAFÍA GENERAL
+   ======================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: var(--font-weight-regular);
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+p {
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+strong {
+  font-weight: var(--font-weight-bold);
+}
+
+/* ========================================
+   3. IMÁGENES Y RECURSOS VISUALES
+   ======================================== */
+
+img,
+picture {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+svg {
+  flex-shrink: 0;
+}
+
+/* ========================================
+   4. CONTROLES Y FORMULARIOS
+   ======================================== */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input,
+textarea,
+select {
+  color: var(--color-text-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-placeholder);
+  opacity: 1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ========================================
+   5. CONTENEDORES GENERALES
+   ======================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--width-container);
+  margin-inline: auto;
+  padding-inline: 28px;
+}
+
+.section {
+  padding-block: var(--spacing-3xl);
+}
+
+.page-title {
+  font-size: var(--font-size-page-title);
+  letter-spacing: -1.5px;
+}
+
+.section-title {
+  font-size: var(--font-size-section-title);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-small {
+  font-size: var(--font-size-small);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.kicker {
+  color: var(--color-primary);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+/* ========================================
+   6. ACCESIBILIDAD
+   ======================================== */
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+::selection {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ========================================
+   7. DISEÑO RESPONSIVE
+   ======================================== */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+  :root {
+    --font-size-hero: 56px;
+    --font-size-page-title: 48px;
+    --font-size-form-title: 40px;
+  }
+
+  .container {
+    padding-inline: 24px;
+  }
+
+  .section {
+    padding-block: var(--spacing-2xl);
+  }
+}
+
+/* Dispositivos móviles */
+
+@media (max-width: 768px) {
+  :root {
+    --font-size-hero: 40px;
+    --font-size-page-title: 36px;
+    --font-size-form-title: 32px;
+    --font-size-intro: 18px;
+    --font-size-button: 16px;
+
+    --height-button: 52px;
+    --height-input: 52px;
+    --height-search: 68px;
+
+    --radius-hero: 24px;
+    --radius-card: 20px;
+  }
+
+  .container {
+    padding-inline: 16px;
+  }
+
+  .section {
+    padding-block: var(--spacing-xl);
+  }
+
+  .page-title {
+    letter-spacing: -0.8px;
+  }
+}
+
+/* Preferencias de movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

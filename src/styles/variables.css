@@ -1,0 +1,124 @@
+
+:root {
+  /* ========================================
+     1. COLORES DE MARCA
+     ======================================== */
+
+  --color-primary: #2F6B3F;
+  --color-primary-dark: #1F4E2D;
+  --color-primary-light: #EAF3E7;
+
+  /* ========================================
+     2. FONDOS Y SUPERFICIES
+     ======================================== */
+
+  --color-background: #F8FAF5;
+  --color-hero: #EDF4E9;
+  --color-white: #FFFFFF;
+  --color-input-background: #FBFCFA;
+
+  /* ========================================
+     3. TEXTOS Y BORDES
+     ======================================== */
+
+  --color-text-primary: #26332A;
+  --color-text-secondary: #68736A;
+  --color-border: #E1E8DF;
+  --color-input-border: #CAD5C8;
+  --color-placeholder: #909792;
+
+  /* ========================================
+     4. INDICADORES Y ESTADOS
+     ======================================== */
+
+  --color-warning: #F2C14E;
+  --color-warning-light: #FFF4D6;
+  --color-request-icon: #FFF5D9;
+  --color-error: #C0392B;
+  --color-success: #48A45D;
+
+  /* Estados de interacción propuestos */
+
+  --color-primary-hover: #1F4E2D;
+  --color-primary-active: #173B22;
+  --color-disabled: #E1E8DF;
+
+  /* ========================================
+     5. TIPOGRAFÍA
+     ======================================== */
+
+  --font-family: 'Inter', Arial, sans-serif;
+
+  --font-size-hero: 72px;
+  --font-size-page-title: 60px;
+  --font-size-form-title: 48px;
+  --font-size-card-title: 24px;
+  --font-size-section-title: 20px;
+  --font-size-intro: 20px;
+  --font-size-body: 16px;
+  --font-size-label: 16px;
+  --font-size-button: 20px;
+  --font-size-small: 14px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ========================================
+     6. BORDES Y FORMAS
+     ======================================== */
+
+  --radius-input: 12px;
+  --radius-button: 16px;
+  --radius-card: 24px;
+  --radius-hero: 40px;
+  --radius-full: 999px;
+
+  --border-width: 1px;
+
+  /* ========================================
+     7. ESPACIADOS
+     ======================================== */
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  --spacing-card-gap: 26px;
+  --spacing-label: 12px;
+
+  /* ========================================
+     8. DIMENSIONES
+     ======================================== */
+
+  --height-input: 60px;
+  --height-button: 60px;
+  --height-search: 80px;
+  --height-textarea: 128px;
+
+  --width-sidebar: 320px;
+  --width-container: 1440px;
+
+  --icon-size-sm: 20px;
+  --icon-size-md: 24px;
+
+  /* ========================================
+     9. SOMBRAS
+     ======================================== */
+
+  --shadow-sm: 0 4px 12px rgba(47, 107, 63, 0.08);
+  --shadow-md: 0 8px 24px rgba(47, 107, 63, 0.12);
+  --shadow-lg: 0 16px 40px rgba(47, 107, 63, 0.15);
+
+  /* ========================================
+     10. TRANSICIONES
+     ======================================== */
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
