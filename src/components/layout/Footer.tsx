@@ -2,85 +2,87 @@
 import { Leaf } from 'lucide-react';
 import './Footer.css';
 
+const currentYear = new Date().getFullYear();
+
 export default function Footer() {
-  const currentYear = new Date().getFullYear();
 
-  return (
-    <footer className="site-footer">
-      <div className="footer-container">
 
-        <div className="footer-main">
+    return (
+        <footer className="site-footer">
+            <div className="footer-container">
 
-          {/* Identidad de AgriMarket */}
+                <div className="footer-main">
 
-          <div className="footer-brand">
+                    {/* Identidad de AgriMarket */}
 
-            <a
-              href="#inicio"
-              className="footer-logo"
-              aria-label="AgriMarket - Inicio"
-            >
-              <span className="footer-logo-icon">
-                <Leaf size={26} aria-hidden="true" />
-              </span>
+                    <div className="footer-brand">
 
-              <span className="footer-logo-text">
-                Agri<span>Market</span>
-              </span>
-            </a>
+                        <a
+                            href="#inicio"
+                            className="footer-logo"
+                            aria-label="AgriMarket - Inicio"
+                        >
+                            <span className="footer-logo-icon">
+                                <Leaf size={26} aria-hidden="true" />
+                            </span>
 
-            <p className="footer-description">
-              Productos frescos, relaciones cercanas
-              y apoyo al campo colombiano.
-            </p>
+                            <span className="footer-logo-text">
+                                Agri<span>Market</span>
+                            </span>
+                        </a>
 
-          </div>
+                        <p className="footer-description">
+                            Productos frescos, relaciones cercanas
+                            y apoyo al campo colombiano.
+                        </p>
 
-          {/* Enlaces de exploración */}
+                    </div>
 
-          <nav
-            className="footer-column"
-            aria-label="Explorar productos"
-          >
-            <h3>Explora</h3>
+                    {/* Enlaces de exploración */}
 
-            <a href="#productos">Productos</a>
-            <a href="#categorias">Categorías</a>
-          </nav>
+                    <nav
+                        className="footer-column"
+                        aria-label="Explorar productos"
+                    >
+                        <h3>Explora</h3>
 
-          {/* Enlaces para productores */}
+                        <a href="#productos">Productos</a>
+                        <a href="#categorias">Categorías</a>
+                    </nav>
 
-          <nav
-            className="footer-column"
-            aria-label="Acceso para productores"
-          >
-            <h3>Productores</h3>
+                    {/* Enlaces para productores */}
 
-            <a href="#login">Iniciar sesión</a>
-            <a href="#registro">Crear cuenta</a>
-          </nav>
+                    <nav
+                        className="footer-column"
+                        aria-label="Acceso para productores"
+                    >
+                        <h3>Productores</h3>
 
-          {/* Información del proyecto */}
+                        <a href="#login">Iniciar sesión</a>
+                        <a href="#registro">Crear cuenta</a>
+                    </nav>
 
-          <div className="footer-column">
-            <h3>AgriMarket</h3>
+                    {/* Información del proyecto */}
 
-            <span>PMV académico</span>
-            <span>Diseñado en Colombia</span>
-          </div>
+                    <div className="footer-column">
+                        <h3>AgriMarket</h3>
 
-        </div>
+                        <span>PMV académico</span>
+                        <span>Diseñado en Colombia</span>
+                    </div>
 
-        {/* Información inferior */}
+                </div>
 
-        <div className="footer-bottom">
-          <p>
-            © {currentYear} AgriMarket · Conectamos
-            el campo con tu mesa
-          </p>
-        </div>
+                {/* Información inferior */}
 
-      </div>
-    </footer>
-  );
+                <div className="footer-bottom">
+                    <p>
+                        © {currentYear} AgriMarket · Conectamos
+                        el campo con tu mesa
+                    </p>
+                </div>
+
+            </div>
+        </footer>
+    );
 }

@@ -5,9 +5,25 @@ import heroImage from '../../assets/images/hero-vegetales.jpg'
 import './Hero.css'
 
 function Hero() {
+
     const handleSearch = (query: string) => {
-        console.log('Producto buscado:', query)
+
+        // Eliminar espacios innecesarios
+        const searchTerm = query.trim()
+
+        // Si la búsqueda está vacía, abrir todo el catálogo
+        if (!searchTerm) {
+            window.location.hash = '#productos'
+            return
+        }
+
+        // Codificar el término de búsqueda
+        const encodedQuery = encodeURIComponent(searchTerm)
+
+        // Redirigir al catálogo con el término ingresado
+        window.location.hash = `#productos?buscar=${encodedQuery}`
     }
+
     return (
         <section
             className="hero-section"

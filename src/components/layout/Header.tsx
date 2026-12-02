@@ -4,12 +4,30 @@ import { Menu, X } from 'lucide-react'
 import Logo from '../common/Logo'
 import './Header.css'
 
-function Header() {
+interface HeaderProps {
+  currentRoute: string
+}
+
+function Header({ currentRoute }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const closeMenu = () => {
     setIsMenuOpen(false)
   }
+
+  // Determinar la opción activa
+  const isHomeActive =
+    currentRoute === '#inicio' ||
+    currentRoute === '#categorias' ||
+    currentRoute === '#destacados'
+
+  const isProductsActive =
+    currentRoute === '#productos' ||
+    currentRoute.startsWith('#productos?') ||
+    currentRoute.startsWith('#producto/')
+
+  const isHowItWorksActive =
+    currentRoute === '#como-funciona'
 
   return (
     <header className="site-header">
@@ -45,7 +63,8 @@ function Header() {
         >
           <a
             href="#inicio"
-            className="header-nav-link header-nav-link--active"
+            className={`header-nav-link ${isHomeActive ? 'header-nav-link--active' : ''}`}
+            aria-current={currentRoute === '#inicio' ? 'page' : undefined}
             onClick={closeMenu}
           >
             Inicio
@@ -53,7 +72,8 @@ function Header() {
 
           <a
             href="#productos"
-            className="header-nav-link"
+            className={`header-nav-link ${isProductsActive ? 'header-nav-link--active' : ''}`}
+            aria-current={currentRoute === '#productos' ? 'page' : undefined}
             onClick={closeMenu}
           >
             Productos
@@ -61,7 +81,8 @@ function Header() {
 
           <a
             href="#como-funciona"
-            className="header-nav-link"
+            className={`header-nav-link ${isHowItWorksActive ? 'header-nav-link--active' : ''}`}
+            aria-current={isHowItWorksActive ? 'location' : undefined}
             onClick={closeMenu}
           >
             Cómo funciona

@@ -51,7 +51,7 @@ export default function Categories() {
           {categories.map((category) => (
             <a
               key={category.id}
-              href="#productos"
+              href={`#productos?categoria=${encodeURIComponent(category.name)}`}
               className="category-card"
             >
               <span className="category-number">
