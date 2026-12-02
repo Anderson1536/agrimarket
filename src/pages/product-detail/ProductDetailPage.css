@@ -1,0 +1,898 @@
+/* ========================================
+   CONTENEDOR PRINCIPAL
+======================================== */
+
+.product-detail-page {
+    min-height: 70vh;
+    padding: 80px 24px 100px;
+    background-color: #F8FAF5;
+}
+
+.product-detail-container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   ENLACE PARA REGRESAR AL CATÁLOGO
+======================================== */
+
+.product-detail-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    margin-bottom: 40px;
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.product-detail-back:hover {
+    color: #1F4E2D;
+    text-decoration: underline;
+}
+
+.product-detail-back:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+
+/* ========================================
+   DISTRIBUCIÓN PRINCIPAL
+======================================== */
+
+.product-detail-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 80px;
+}
+
+
+/* ========================================
+   FOTOGRAFÍA DEL PRODUCTO
+======================================== */
+
+.product-detail-figure {
+    position: relative;
+    margin: 0;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 28px;
+    background-color: #EAF3E7;
+}
+
+.product-detail-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.product-detail-caption {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    padding: 8px 12px;
+    background-color: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    color: #68736A;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   INFORMACIÓN DEL PRODUCTO
+======================================== */
+
+.product-detail-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding-top: 48px;
+}
+
+.product-detail-eyebrow {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+}
+
+.product-detail-title {
+    margin: 0 0 32px;
+    color: #26332A;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   PRECIO DEL PRODUCTO
+======================================== */
+
+.product-detail-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.product-detail-price strong {
+    color: var(--color-primary);
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.product-detail-price span {
+    color: #68736A;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+/* ========================================
+   DESCRIPCIÓN
+======================================== */
+
+.product-detail-description {
+    margin: 0;
+    color: #68736A;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   TABLETS Y PORTÁTILES PEQUEÑOS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .product-detail-page {
+        padding: 56px 24px 80px;
+    }
+
+    .product-detail-grid {
+        gap: 40px;
+    }
+
+    .product-detail-info {
+        padding-top: 24px;
+    }
+
+    .product-detail-title {
+        font-size: 48px;
+    }
+
+    .product-detail-price strong {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ========================================
+   DISTRIBUCIÓN DE UNA COLUMNA
+======================================== */
+
+@media (max-width: 900px) {
+
+    .product-detail-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .product-detail-figure {
+        aspect-ratio: 4 / 3;
+    }
+
+    .product-detail-info {
+        padding-top: 0;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .product-detail-page {
+        padding: 32px 20px 56px;
+    }
+
+    .product-detail-back {
+        margin-bottom: 24px;
+        font-size: 16px;
+    }
+
+    .product-detail-grid {
+        gap: 32px;
+    }
+
+    .product-detail-figure {
+        aspect-ratio: 8 / 9;
+        border-radius: 20px;
+    }
+
+    .product-detail-caption {
+        bottom: 12px;
+        left: 12px;
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+
+    .product-detail-eyebrow {
+        margin-bottom: 16px;
+        font-size: 12px;
+    }
+
+    .product-detail-title {
+        margin-bottom: 20px;
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .product-detail-price {
+        margin-bottom: 24px;
+        gap: 6px;
+    }
+
+    .product-detail-price strong {
+        font-size: 28px;
+    }
+
+    .product-detail-price span {
+        font-size: 16px;
+    }
+
+    .product-detail-description {
+        font-size: 16px;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES PEQUEÑOS
+======================================== */
+
+@media (max-width: 360px) {
+
+    .product-detail-title {
+        font-size: 32px;
+    }
+
+    .product-detail-price strong {
+        font-size: 26px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-detail-back {
+        transition: none;
+    }
+
+}
+
+
+/* ========================================
+   DISPONIBILIDAD DEL PRODUCTO
+======================================== */
+
+.product-detail-availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    margin-bottom: 32px;
+    background-color: #EAF3E7;
+    border-radius: 30px;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.product-detail-status-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    background-color: #48A45D;
+    border-radius: 50%;
+}
+
+/* Estado sin existencias */
+
+.product-detail-availability--unavailable {
+    background-color: #EEF0ED;
+    color: #68736A;
+}
+
+.product-detail-availability--unavailable .product-detail-status-dot {
+    background-color: #909792;
+}
+
+
+/* ========================================
+   TARJETA DEL PRODUCTOR
+======================================== */
+
+.product-detail-producer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 32px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #E1E8DF;
+    border-radius: 18px;
+}
+
+.product-detail-producer-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    background-color: #EAF3E7;
+    border-radius: 50%;
+    color: var(--color-primary);
+}
+
+.product-detail-producer-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    min-width: 0;
+}
+
+.product-detail-producer-label {
+    color: #68736A;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.product-detail-producer-name {
+    margin: 0;
+    color: #26332A;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.product-detail-producer-location {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    color: #68736A;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.product-detail-producer-location svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.product-detail-producer-location span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   ADAPTACIÓN A DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .product-detail-price {
+        margin-bottom: 12px;
+    }
+
+    .product-detail-availability {
+        padding: 8px 12px;
+        margin-bottom: 24px;
+        font-size: 12px;
+    }
+
+    .product-detail-status-dot {
+        width: 7px;
+        height: 7px;
+    }
+
+    .product-detail-producer {
+        gap: 12px;
+        margin-top: 24px;
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .product-detail-producer-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .product-detail-producer-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .product-detail-producer-info {
+        gap: 4px;
+    }
+
+    .product-detail-producer-label {
+        font-size: 12px;
+    }
+
+    .product-detail-producer-name {
+        font-size: 16px;
+    }
+
+    .product-detail-producer-location {
+        font-size: 12px;
+    }
+
+    .product-detail-producer-location svg {
+        width: 14px;
+        height: 14px;
+    }
+
+}
+
+
+/* ========================================
+   ACCIONES DEL CONSUMIDOR
+======================================== */
+
+.product-detail-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    margin-top: 32px;
+}
+
+.product-detail-purchase-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 56px;
+    padding: 16px 24px;
+    box-sizing: border-box;
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: 14px;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(47, 107, 63, 0.15);
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.product-detail-purchase-button:not(:disabled):hover {
+    background-color: #1F4E2D;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(47, 107, 63, 0.2);
+}
+
+.product-detail-purchase-button:not(:disabled):active {
+    transform: translateY(0);
+}
+
+.product-detail-purchase-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.product-detail-purchase-button svg {
+    flex-shrink: 0;
+}
+
+
+/* Estado deshabilitado */
+
+.product-detail-purchase-button:disabled {
+    background-color: #E1E8DF;
+    color: #68736A;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* Mensaje informativo */
+
+.product-detail-purchase-note {
+    margin: 0;
+    color: #68736A;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* ========================================
+   BENEFICIOS DE AGRIMARKET
+======================================== */
+
+.product-detail-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 88px;
+    padding: 32px 0;
+    border-top: 1px solid #E1E8DF;
+    border-bottom: 1px solid #E1E8DF;
+}
+
+.product-detail-benefit {
+    min-width: 0;
+    padding: 8px 32px;
+}
+
+.product-detail-benefit:not(:last-child) {
+    border-right: 1px solid #E1E8DF;
+}
+
+.product-detail-benefit-number {
+    display: block;
+    margin-bottom: 12px;
+    color: #68736A;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.product-detail-benefit-title {
+    margin: 0 0 8px;
+    color: #26332A;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.product-detail-benefit-description {
+    margin: 0;
+    color: #68736A;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .product-detail-benefits {
+        margin-top: 64px;
+        padding: 24px 0;
+    }
+
+    .product-detail-benefit {
+        padding: 8px 24px;
+    }
+
+}
+
+
+/* ========================================
+   BENEFICIOS EN UNA COLUMNA
+======================================== */
+
+@media (max-width: 768px) {
+
+    .product-detail-benefits {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 24px 0;
+    }
+
+    .product-detail-benefit {
+        padding: 24px 0;
+    }
+
+    .product-detail-benefit:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #E1E8DF;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .product-detail-actions {
+        margin-top: 24px;
+        gap: 12px;
+    }
+
+    .product-detail-purchase-button {
+        min-height: 48px;
+        padding: 12px 16px;
+        border-radius: 12px;
+        font-size: 16px;
+        gap: 10px;
+    }
+
+    .product-detail-purchase-button svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .product-detail-purchase-note {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .product-detail-benefits {
+        margin-top: 64px;
+        padding: 24px 0;
+    }
+
+    .product-detail-benefit {
+        padding: 20px 0;
+    }
+
+    .product-detail-benefit-number {
+        margin-bottom: 8px;
+        font-size: 12px;
+    }
+
+    .product-detail-benefit-title {
+        margin-bottom: 6px;
+        font-size: 16px;
+    }
+
+    .product-detail-benefit-description {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-detail-purchase-button {
+        transition: none;
+    }
+
+    .product-detail-purchase-button:not(:disabled):hover {
+        transform: none;
+    }
+
+}
+
+
+/* ========================================
+   PRODUCTO NO ENCONTRADO
+======================================== */
+
+.product-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 460px;
+  padding: 64px 32px;
+  box-sizing: border-box;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E8DF;
+  border-radius: 28px;
+  text-align: center;
+}
+
+.product-not-found-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 28px;
+  background-color: #EAF3E7;
+  border-radius: 50%;
+  color: var(--color-primary);
+}
+
+.product-not-found-eyebrow {
+  margin-bottom: 16px;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.product-not-found-title {
+  margin: 0 0 20px;
+  color: #26332A;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  overflow-wrap: anywhere;
+}
+
+.product-not-found-description {
+  max-width: 560px;
+  margin: 0 0 32px;
+  color: #68736A;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.product-not-found-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 100%;
+  min-height: 56px;
+  padding: 14px 28px;
+  box-sizing: border-box;
+  background-color: var(--color-primary);
+  border-radius: 14px;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.product-not-found-button svg {
+  flex-shrink: 0;
+}
+
+.product-not-found-button:hover {
+  background-color: #1F4E2D;
+  transform: translateY(-2px);
+}
+
+.product-not-found-button:active {
+  transform: translateY(0);
+}
+
+.product-not-found-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+  .product-not-found {
+    min-height: 380px;
+    padding: 40px 20px;
+    border-radius: 20px;
+  }
+
+  .product-not-found-icon {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 24px;
+  }
+
+  .product-not-found-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .product-not-found-eyebrow {
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+
+  .product-not-found-title {
+    margin-bottom: 16px;
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .product-not-found-description {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+
+  .product-not-found-button {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 16px;
+    border-radius: 12px;
+  }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES PEQUEÑOS
+======================================== */
+
+@media (max-width: 360px) {
+
+  .product-not-found-title {
+    font-size: 28px;
+  }
+
+  .product-not-found-description {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .product-not-found-button {
+    transition: none;
+  }
+
+  .product-not-found-button:hover {
+    transform: none;
+  }
+
+}

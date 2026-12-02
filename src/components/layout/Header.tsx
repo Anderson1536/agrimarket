@@ -24,7 +24,9 @@ function Header({ currentRoute }: HeaderProps) {
   const isProductsActive =
     currentRoute === '#productos' ||
     currentRoute.startsWith('#productos?') ||
-    currentRoute.startsWith('#producto/')
+    currentRoute === '#producto' ||
+    currentRoute.startsWith('#producto/') ||
+    currentRoute.startsWith('#producto?');
 
   const isHowItWorksActive =
     currentRoute === '#como-funciona'
