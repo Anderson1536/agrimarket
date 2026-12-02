@@ -1,0 +1,108 @@
+
+/* Contenedor del buscador */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 76px;
+  padding: 8px 8px 8px 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E8DF;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(38, 51, 42, 0.08);
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+/* Icono de búsqueda */
+
+.search-bar-icon {
+  flex-shrink: 0;
+  color: #68736A;
+}
+
+/* Campo de búsqueda */
+
+.search-bar-input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 12px 0;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #26332A;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+.search-bar-input::placeholder {
+  color: #909792;
+  opacity: 1;
+}
+
+/* Estado de enfoque */
+
+.search-bar:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(47, 107, 63, 0.12);
+}
+
+/* Botón de búsqueda */
+
+.search-bar-button {
+  flex-shrink: 0;
+  min-height: 56px;
+  padding: 12px 28px;
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-bar-button:hover {
+  background-color: #1F4E2D;
+}
+
+.search-bar-button:active {
+  background-color: #183D25;
+}
+
+.search-bar-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 480px) {
+  .search-bar {
+    min-height: 60px;
+    gap: 8px;
+    padding: 6px 6px 6px 12px;
+    border-radius: 14px;
+  }
+
+  .search-bar-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .search-bar-input {
+    font-size: 14px;
+  }
+
+  .search-bar-button {
+    min-height: 44px;
+    padding: 10px 16px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+}

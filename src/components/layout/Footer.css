@@ -1,0 +1,206 @@
+
+/* Pie de página */
+
+.site-footer {
+  background-color: #1F4E2D;
+  color: #FFFFFF;
+  padding: 64px 24px 28px;
+}
+
+.footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Distribución principal */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 48px;
+}
+
+/* Identidad de AgriMarket */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.footer-logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: #2F6B3F;
+  color: #FFFFFF;
+  border-radius: 14px 14px 14px 4px;
+}
+
+.footer-logo-text {
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.footer-logo-text span {
+  color: #A9D4AD;
+}
+
+.footer-description {
+  max-width: 320px;
+  color: #D4E3D6;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Columnas de navegación */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.footer-column h3 {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.footer-column a,
+.footer-column span {
+  color: #D4E3D6;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.footer-column a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-column a:focus-visible,
+.footer-logo:focus-visible {
+  outline: 2px solid #F2C14E;
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+
+/* Información inferior */
+
+.footer-bottom {
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #D4E3D6;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Adaptación a tabletas */
+
+@media (max-width: 1024px) {
+  .footer-main {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-description {
+    max-width: 420px;
+  }
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 40px 20px 24px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+    padding-bottom: 32px;
+  }
+
+  .footer-logo {
+    margin-bottom: 18px;
+  }
+
+  .footer-logo-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer-logo-text {
+    font-size: 24px;
+  }
+
+  .footer-description {
+    font-size: 15px;
+  }
+
+  .footer-column {
+    gap: 12px;
+  }
+
+  .footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .footer-column a,
+  .footer-column span {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    padding-top: 24px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-column a {
+    transition: none;
+  }
+}

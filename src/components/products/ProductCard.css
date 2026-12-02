@@ -1,0 +1,207 @@
+
+/* Tarjeta de producto */
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E8DF;
+  border-radius: 22px;
+  overflow: hidden;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(38, 51, 42, 0.08);
+}
+
+/* Fotografía */
+
+.product-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.25;
+  overflow: hidden;
+  background-color: #EAF3E7;
+}
+
+.product-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Indicador de disponibilidad */
+
+.product-card-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  background-color: #FFFFFF;
+  color: #2F6B3F;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.product-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #48A45D;
+}
+
+.product-card-badge.unavailable {
+  color: #68736A;
+}
+
+.product-card-badge.unavailable .product-status-dot {
+  background-color: #909792;
+}
+
+/* Información del producto */
+
+.product-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+}
+
+.product-card-category {
+  color: #2F6B3F;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.product-card-name {
+  color: #26332A;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.product-card-producer {
+  color: #68736A;
+  font-size: 14px;
+  margin: 0 0 26px;
+}
+
+/* Precio y acceso al detalle */
+
+.product-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #E1E8DF;
+}
+
+.product-card-price strong {
+  color: #2F6B3F;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.product-card-price span {
+  color: #68736A;
+  font-size: 14px;
+}
+
+.product-card-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  color: #2F6B3F;
+  background-color: #EAF3E7;
+  border-radius: 50%;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.product-card-action:hover {
+  color: #FFFFFF;
+  background-color: #2F6B3F;
+}
+
+.product-card-action:focus-visible {
+  outline: 2px solid #2F6B3F;
+  outline-offset: 4px;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 600px) {
+  .product-card {
+    border-radius: 18px;
+  }
+
+  .product-card-body {
+    padding: 16px;
+  }
+
+  .product-card-category {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .product-card-name {
+    font-size: 20px;
+  }
+
+  .product-card-producer {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .product-card-price strong {
+    font-size: 19px;
+  }
+
+  .product-card-price span {
+    font-size: 12px;
+  }
+
+  .product-card-action {
+    width: 36px;
+    height: 36px;
+  }
+
+  .product-card-badge {
+    top: 10px;
+    left: 10px;
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .product-card-action {
+    transition: none;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+}

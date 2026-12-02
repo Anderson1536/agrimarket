@@ -1,0 +1,181 @@
+
+/* Encabezado principal */
+
+.site-header {
+  width: 100%;
+  background-color: #F8FAF5;
+  border-bottom: 1px solid #E1E8DF;
+}
+
+.header-container {
+  max-width: 1440px;
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* Logotipo */
+
+.header-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Navegación principal */
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.header-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 0;
+  color: #68736A;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.header-nav-link:hover {
+  color: var(--color-primary);
+}
+
+/* Opción activa */
+
+.header-nav-link--active {
+  color: var(--color-primary);
+}
+
+.header-nav-link--active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background-color: var(--color-primary);
+}
+
+/* Separador */
+
+.header-nav-divider {
+  width: 1px;
+  height: 28px;
+  background-color: #E1E8DF;
+}
+
+/* Acceso para productores */
+
+.header-producer-button {
+  min-height: 52px;
+  padding: 12px 24px;
+  font-size: 18px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Botón del menú móvil */
+
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background-color: transparent;
+  border: 1px solid #CAD5C8;
+  border-radius: 12px;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.header-brand:focus-visible,
+.header-nav-link:focus-visible,
+.mobile-menu-toggle:focus-visible,
+.header-producer-button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* Adaptación a tabletas y móviles */
+
+@media (max-width: 900px) {
+  .header-container {
+    position: relative;
+    min-height: 76px;
+    padding: 16px 24px;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 20px 24px;
+    background-color: #F8FAF5;
+    border-bottom: 1px solid #E1E8DF;
+    box-shadow: 0 12px 24px rgba(38, 51, 42, 0.08);
+  }
+
+  .header-nav--open {
+    display: flex;
+  }
+
+  .header-nav-link {
+    padding: 14px 16px;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .header-nav-link--active {
+    background-color: #EAF3E7;
+  }
+
+  .header-nav-link--active::after {
+    display: none;
+  }
+
+  .header-nav-divider {
+    display: none;
+  }
+
+  .header-producer-button {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 16px;
+  }
+}
+
+/* Pantallas pequeñas */
+
+@media (max-width: 480px) {
+  .header-container {
+    min-height: 70px;
+    padding: 12px 16px;
+  }
+
+  .header-nav {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,98 @@
+
+/* Identidad visual de AgriMarket */
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: 14px 14px 14px 4px;
+}
+
+.brand-logo-name {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: -0.8px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.brand-logo-name span {
+  color: var(--color-primary);
+}
+
+/* Tamaño pequeño */
+
+.brand-logo--small .brand-logo-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px 12px 12px 4px;
+}
+
+.brand-logo--small .brand-logo-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.brand-logo--small .brand-logo-name {
+  font-size: 20px;
+}
+
+/* Tamaño mediano */
+
+.brand-logo--medium .brand-logo-icon {
+  width: 44px;
+  height: 44px;
+}
+
+.brand-logo--medium .brand-logo-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.brand-logo--medium .brand-logo-name {
+  font-size: 24px;
+}
+
+/* Tamaño grande */
+
+.brand-logo--large .brand-logo-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 20px 20px 20px 5px;
+}
+
+.brand-logo--large .brand-logo-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.brand-logo--large .brand-logo-name {
+  font-size: 32px;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 480px) {
+  .brand-logo {
+    gap: 8px;
+  }
+
+  .brand-logo--medium .brand-logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-logo--medium .brand-logo-name {
+    font-size: 21px;
+  }
+}

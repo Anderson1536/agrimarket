@@ -1,0 +1,158 @@
+
+/* Sección de productos destacados */
+
+.featured-section {
+  background-color: #FFFFFF;
+  padding: 80px 24px;
+}
+
+.featured-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Encabezado */
+
+.featured-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 44px;
+}
+
+.featured-eyebrow {
+  display: block;
+  color: #2F6B3F;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.featured-title {
+  color: #26332A;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 0;
+}
+
+.featured-description {
+  max-width: 440px;
+  color: #68736A;
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Distribución de productos */
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Acceso al catálogo */
+
+.featured-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 44px;
+}
+
+.featured-catalog-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #CAD5C8;
+  border-radius: 14px;
+  color: #2F6B3F;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.featured-catalog-link:hover {
+  background-color: #EAF3E7;
+  border-color: #2F6B3F;
+}
+
+.featured-catalog-link:focus-visible {
+  outline: 2px solid #2F6B3F;
+  outline-offset: 4px;
+}
+
+/* Tabletas */
+
+@media (max-width: 1024px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-title {
+    font-size: 40px;
+  }
+
+  .featured-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+/* Dispositivos móviles */
+
+@media (max-width: 600px) {
+  .featured-section {
+    padding: 56px 20px;
+  }
+
+  .featured-title {
+    font-size: 32px;
+    letter-spacing: -0.8px;
+  }
+
+  .featured-eyebrow {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .featured-description {
+    font-size: 16px;
+  }
+
+  .featured-header {
+    margin-bottom: 28px;
+  }
+
+  .featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .featured-footer {
+    margin-top: 28px;
+  }
+
+  .featured-catalog-link {
+    font-size: 15px;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
