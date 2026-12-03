@@ -6,7 +6,7 @@ import {
     MapPin,
     PackageSearch,
 } from 'lucide-react';
-import { products } from '../../data/products';
+import { getProducts } from '../../services/productService';
 import './ProductDetailPage.css';
 
 
@@ -36,6 +36,8 @@ interface ProductDetailPageProps {
 export default function ProductDetailPage({
     productId,
 }: ProductDetailPageProps) {
+
+    const products = getProducts();
 
     // Obtener el producto seleccionado
     const product = products.find(

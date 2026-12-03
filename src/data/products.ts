@@ -13,6 +13,7 @@ export const products: Product[] = [
     category: 'Hortalizas',
     price: 4200,
     producer: 'Finca El Recuerdo',
+    producerId: 'producer-demo-001',
     location: 'Fusagasugá, Cundinamarca',
     description:
       'Tomates frescos de excelente calidad, cultivados directamente en nuestra finca. Ideales para ensaladas, salsas y preparaciones caseras.',

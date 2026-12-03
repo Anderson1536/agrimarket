@@ -1,55 +1,57 @@
 
 import { ArrowRight } from 'lucide-react';
-import { products } from '../../data/products';
+import { getProducts } from '../../services/productService';
 import ProductCard from '../products/ProductCard';
 import './FeaturedProducts.css';
 
 export default function FeaturedProducts() {
-  const featuredProducts = products.slice(0, 4);
+    const products = getProducts();
+    const featuredProducts = products.slice(0, 4);
 
-  return (
-    <section className="featured-section" id="destacados">
-      <div className="featured-container">
 
-        <div className="featured-header">
+    return (
+        <section className="featured-section" id="destacados">
+            <div className="featured-container">
 
-          <div>
-            <span className="featured-eyebrow">
-              Selección de la semana
-            </span>
+                <div className="featured-header">
 
-            <h2 className="featured-title">
-              Productos recién cosechados
-            </h2>
-          </div>
+                    <div>
+                        <span className="featured-eyebrow">
+                            Selección de la semana
+                        </span>
 
-          <p className="featured-description">
-            Descubre los productos disponibles de nuestros
-            productores locales.
-          </p>
+                        <h2 className="featured-title">
+                            Productos recién cosechados
+                        </h2>
+                    </div>
 
-        </div>
+                    <p className="featured-description">
+                        Descubre los productos disponibles de nuestros
+                        productores locales.
+                    </p>
 
-        <div className="featured-grid">
-          {featuredProducts.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-            />
-          ))}
-        </div>
+                </div>
 
-        <div className="featured-footer">
-          <a
-            href="#productos"
-            className="featured-catalog-link"
-          >
-            Explorar todo el catálogo
-            <ArrowRight size={20} />
-          </a>
-        </div>
+                <div className="featured-grid">
+                    {featuredProducts.map((product) => (
+                        <ProductCard
+                            key={product.id}
+                            product={product}
+                        />
+                    ))}
+                </div>
 
-      </div>
-    </section>
-  );
+                <div className="featured-footer">
+                    <a
+                        href="#productos"
+                        className="featured-catalog-link"
+                    >
+                        Explorar todo el catálogo
+                        <ArrowRight size={20} />
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    );
 }

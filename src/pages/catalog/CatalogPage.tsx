@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 
 import ProductCard from '../../components/products/ProductCard';
-import { products } from '../../data/products';
+import { getProducts } from '../../services/productService';
 import type { ProductCategory } from '../../types/product';
 import './CatalogPage.css';
 
@@ -104,6 +104,7 @@ function getInitialCategory(): CategoryFilter {
 
 export default function CatalogPage() {
 
+    const products = getProducts();
 
     // Estado de la búsqueda
     const [searchTerm, setSearchTerm] = useState<string>(

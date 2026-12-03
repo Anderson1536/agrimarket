@@ -10,7 +10,7 @@ import {
     AlertCircle,
 } from 'lucide-react';
 
-import { products } from '../../data/products';
+import { getProducts } from '../../services/productService';
 
 import { createPurchaseRequest } from '../../services/purchaseRequestService';
 
@@ -40,6 +40,8 @@ const initialFormData: PurchaseRequestFormData = {
 export default function PurchaseRequestPage({
     productId,
 }: PurchaseRequestPageProps) {
+
+    const products = getProducts();
 
     // Estado de los datos del formulario
     const [formData, setFormData] =
