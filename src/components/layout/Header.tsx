@@ -21,12 +21,21 @@ function Header({ currentRoute }: HeaderProps) {
     currentRoute === '#categorias' ||
     currentRoute === '#destacados'
 
+
+
   const isProductsActive =
     currentRoute === '#productos' ||
     currentRoute.startsWith('#productos?') ||
     currentRoute === '#producto' ||
     currentRoute.startsWith('#producto/') ||
-    currentRoute.startsWith('#producto?');
+    currentRoute.startsWith('#producto?') ||
+    currentRoute === '#solicitud' ||
+    currentRoute.startsWith('#solicitud/') ||
+    currentRoute.startsWith('#solicitud?') ||
+    currentRoute === '#solicitud-confirmada' ||
+    currentRoute.startsWith('#solicitud-confirmada?');
+
+
 
   const isHowItWorksActive =
     currentRoute === '#como-funciona'

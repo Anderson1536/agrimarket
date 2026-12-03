@@ -126,15 +126,15 @@ export default function ProductDetailPage({
 
     // Iniciar el proceso de solicitud de compra
     const handlePurchaseRequest = () => {
+
         if (!isAvailable) {
             return;
         }
 
-        console.log(
-            'Solicitud de compra para el producto:',
-            product.id
-        );
+        window.location.hash = `#solicitud/${product.id}`;
+
     };
+
 
 
     return (

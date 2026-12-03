@@ -1,0 +1,870 @@
+/* ========================================
+   PÁGINA DE SOLICITUD DE COMPRA
+======================================== */
+
+.purchase-request-page {
+    min-height: 70vh;
+    padding: 80px 24px 100px;
+    background-color: #F8FAF5;
+}
+
+.purchase-request-container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   NAVEGACIÓN
+======================================== */
+
+.purchase-request-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    margin-bottom: 40px;
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.purchase-request-back:hover {
+    color: #1F4E2D;
+    text-decoration: underline;
+}
+
+.purchase-request-back:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+
+/* ========================================
+   DISTRIBUCIÓN PRINCIPAL
+======================================== */
+
+.purchase-request-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+    gap: 80px;
+}
+
+.purchase-request-info {
+    min-width: 0;
+    padding-top: 32px;
+}
+
+.purchase-request-eyebrow {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+}
+
+.purchase-request-title {
+    margin: 0 0 24px;
+    color: #26332A;
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: -2px;
+    overflow-wrap: anywhere;
+}
+
+.purchase-request-description {
+    margin: 0;
+    color: #68736A;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   PRODUCTO SELECCIONADO
+======================================== */
+
+.purchase-request-product {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid #E1E8DF;
+}
+
+.purchase-request-product-image {
+    display: block;
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.purchase-request-product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.purchase-request-product-label {
+    color: #68736A;
+    font-size: 14px;
+}
+
+.purchase-request-product-name {
+    margin: 0;
+    color: #26332A;
+    font-size: 20px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.purchase-request-product-price {
+    color: #68736A;
+    font-size: 16px;
+}
+
+
+/* ========================================
+   CONTENEDOR DEL FORMULARIO
+======================================== */
+
+.purchase-request-form-card {
+    min-width: 0;
+    padding: 44px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #E1E8DF;
+    border-radius: 24px;
+}
+
+.purchase-request-form-title {
+    margin: 0 0 12px;
+    color: #26332A;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.purchase-request-form-description {
+    margin: 0;
+    color: #68736A;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+
+/* ========================================
+   ESTADOS DE ERROR
+======================================== */
+
+.purchase-request-error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    padding: 48px 32px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #E1E8DF;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.purchase-request-error-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 24px;
+    background-color: #EAF3E7;
+    border-radius: 50%;
+    color: var(--color-primary);
+}
+
+.purchase-request-error h1 {
+    margin: 0 0 20px;
+    color: #26332A;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.purchase-request-error p {
+    max-width: 540px;
+    margin: 0 0 28px;
+    color: #68736A;
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.purchase-request-error-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 100%;
+    min-height: 52px;
+    padding: 14px 24px;
+    box-sizing: border-box;
+    background-color: var(--color-primary);
+    border-radius: 14px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.purchase-request-error-button svg {
+    flex-shrink: 0;
+}
+
+.purchase-request-error-button:hover {
+    background-color: #1F4E2D;
+}
+
+.purchase-request-error-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .purchase-request-page {
+        padding: 56px 24px 80px;
+    }
+
+    .purchase-request-grid {
+        gap: 40px;
+    }
+
+    .purchase-request-title {
+        font-size: 48px;
+    }
+
+    .purchase-request-form-card {
+        padding: 32px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .purchase-request-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .purchase-request-info {
+        padding-top: 0;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .purchase-request-page {
+        padding: 32px 20px 56px;
+    }
+
+    .purchase-request-back {
+        margin-bottom: 28px;
+        font-size: 16px;
+    }
+
+    .purchase-request-grid {
+        gap: 32px;
+    }
+
+    .purchase-request-eyebrow {
+        margin-bottom: 16px;
+        font-size: 12px;
+    }
+
+    .purchase-request-title {
+        margin-bottom: 20px;
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .purchase-request-description {
+        font-size: 16px;
+    }
+
+    .purchase-request-product {
+        gap: 14px;
+        margin-top: 32px;
+        padding-top: 24px;
+    }
+
+    .purchase-request-product-image {
+        width: 80px;
+        height: 80px;
+        border-radius: 12px;
+    }
+
+    .purchase-request-product-info {
+        gap: 6px;
+    }
+
+    .purchase-request-product-label {
+        font-size: 12px;
+    }
+
+    .purchase-request-product-name {
+        font-size: 16px;
+    }
+
+    .purchase-request-product-price {
+        font-size: 14px;
+    }
+
+    .purchase-request-form-card {
+        padding: 24px;
+        border-radius: 20px;
+    }
+
+    .purchase-request-form-title {
+        font-size: 18px;
+    }
+
+    .purchase-request-form-description {
+        font-size: 14px;
+    }
+
+    .purchase-request-error {
+        min-height: 360px;
+        padding: 32px 20px;
+        border-radius: 20px;
+    }
+
+    .purchase-request-error h1 {
+        font-size: 30px;
+    }
+
+    .purchase-request-error p {
+        font-size: 16px;
+    }
+
+    .purchase-request-error-button {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 360px) {
+
+    .purchase-request-title {
+        font-size: 32px;
+    }
+
+    .purchase-request-form-card {
+        padding: 20px;
+    }
+
+    .purchase-request-error h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* ========================================
+   FORMULARIO DE SOLICITUD DE COMPRA
+======================================== */
+
+.purchase-request-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 36px;
+}
+
+
+/* ========================================
+   CAMPOS DEL FORMULARIO
+======================================== */
+
+.purchase-request-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.purchase-request-field label {
+    color: #26332A;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.purchase-request-required {
+    color: #C0392B;
+}
+
+.purchase-request-field-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* ========================================
+   INPUTS Y TEXTAREA
+======================================== */
+
+.purchase-request-input,
+.purchase-request-textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 16px;
+    background-color: #FBFCFA;
+    border: 1px solid #CAD5C8;
+    border-radius: 12px;
+    color: #26332A;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.purchase-request-input {
+    min-height: 56px;
+}
+
+.purchase-request-textarea {
+    min-height: 124px;
+    resize: vertical;
+}
+
+.purchase-request-input::placeholder,
+.purchase-request-textarea::placeholder {
+    color: #909792;
+    opacity: 1;
+}
+
+.purchase-request-input:hover,
+.purchase-request-textarea:hover {
+    border-color: #9DBFA1;
+}
+
+.purchase-request-input:focus,
+.purchase-request-textarea:focus {
+    border-color: var(--color-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(47, 107, 63, 0.12);
+}
+
+
+/* ========================================
+   CONTROL DE CANTIDAD
+======================================== */
+
+.purchase-request-quantity-control {
+    position: relative;
+    min-width: 0;
+}
+
+.purchase-request-quantity-control .purchase-request-input {
+    padding-right: 52px;
+}
+
+.purchase-request-quantity-unit {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    color: #68736A;
+    font-size: 14px;
+    font-weight: 500;
+    pointer-events: none;
+}
+
+
+/* ========================================
+   ACCIONES DEL FORMULARIO
+======================================== */
+
+.purchase-request-form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.purchase-request-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 56px;
+    padding: 14px 24px;
+    box-sizing: border-box;
+    background-color: var(--color-primary);
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(47, 107, 63, 0.15);
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.purchase-request-submit svg {
+    flex-shrink: 0;
+}
+
+.purchase-request-submit:hover {
+    background-color: #1F4E2D;
+    box-shadow: 0 10px 24px rgba(47, 107, 63, 0.22);
+    transform: translateY(-2px);
+}
+
+.purchase-request-submit:active {
+    transform: translateY(0);
+}
+
+.purchase-request-submit:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+.purchase-request-submit:disabled {
+    background-color: #E1E8DF;
+    box-shadow: none;
+    color: #68736A;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* ========================================
+   MENSAJE INFORMATIVO
+======================================== */
+
+.purchase-request-privacy {
+    margin: 0;
+    color: #68736A;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .purchase-request-form {
+        gap: 20px;
+        margin-top: 28px;
+    }
+
+    .purchase-request-field-row {
+        gap: 16px;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .purchase-request-form {
+        gap: 20px;
+        margin-top: 28px;
+    }
+
+    .purchase-request-field {
+        gap: 8px;
+    }
+
+    .purchase-request-field label {
+        font-size: 14px;
+    }
+
+    .purchase-request-field-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .purchase-request-input,
+    .purchase-request-textarea {
+        padding: 12px 14px;
+        font-size: 16px;
+    }
+
+    .purchase-request-input {
+        min-height: 48px;
+    }
+
+    .purchase-request-textarea {
+        min-height: 104px;
+    }
+
+    .purchase-request-quantity-control .purchase-request-input {
+        padding-right: 46px;
+    }
+
+    .purchase-request-quantity-unit {
+        right: 14px;
+        font-size: 12px;
+    }
+
+    .purchase-request-submit {
+        min-height: 50px;
+        padding: 12px 16px;
+        gap: 10px;
+        font-size: 16px;
+        border-radius: 12px;
+    }
+
+    .purchase-request-submit svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .purchase-request-form-actions {
+        gap: 12px;
+    }
+
+    .purchase-request-privacy {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   DISPOSITIVOS MÓVILES PEQUEÑOS
+======================================== */
+
+@media (max-width: 360px) {
+
+    .purchase-request-form {
+        gap: 16px;
+    }
+
+    .purchase-request-field-row {
+        gap: 16px;
+    }
+
+}
+
+
+/* ========================================
+   ACCESIBILIDAD Y MOVIMIENTO REDUCIDO
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .purchase-request-input,
+    .purchase-request-textarea,
+    .purchase-request-submit {
+        transition: none;
+    }
+
+    .purchase-request-submit:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ========================================
+   ESTADOS DE VALIDACIÓN
+======================================== */
+
+.purchase-request-input--error,
+.purchase-request-input--error:hover {
+    border-color: #C0392B;
+    background-color: #FFF9F8;
+}
+
+.purchase-request-input--error:focus {
+    border-color: #C0392B;
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.12);
+}
+
+
+/* ========================================
+   MENSAJES DE ERROR
+======================================== */
+
+.purchase-request-field-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin: 0;
+    color: #C0392B;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.purchase-request-field-error svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.purchase-request-field-error span {
+    min-width: 0;
+}
+
+
+/* ========================================
+   MENSAJE DE VALIDACIÓN EXITOSA
+======================================== */
+
+
+.purchase-request-success>svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+
+
+/* ========================================
+   AJUSTES RESPONSIVE DE VALIDACIÓN
+======================================== */
+
+@media (max-width: 600px) {
+
+    .purchase-request-field-error {
+        font-size: 12px;
+    }
+
+    .purchase-request-field-error svg {
+        width: 14px;
+        height: 14px;
+    }
+
+}
+
+
+/* ========================================
+   ERROR DE ALMACENAMIENTO
+======================================== */
+
+.purchase-request-storage-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    background-color: #FFF9F8;
+    border: 1px solid #E8B9B3;
+    border-radius: 12px;
+    color: #C0392B;
+}
+
+.purchase-request-storage-error>svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.purchase-request-storage-error-content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.purchase-request-storage-error-content strong {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.purchase-request-storage-error-content p {
+    margin: 0;
+    color: #68736A;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   BOTÓN DESHABILITADO
+======================================== */
+
+.purchase-request-submit:disabled,
+.purchase-request-submit:disabled:hover,
+.purchase-request-submit:disabled:active {
+    background-color: #E1E8DF;
+    color: #68736A;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* ========================================
+   AJUSTES RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .purchase-request-storage-error {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .purchase-request-storage-error>svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .purchase-request-storage-error-content strong {
+        font-size: 14px;
+    }
+
+    .purchase-request-storage-error-content p {
+        font-size: 13px;
+    }
+
+}
