@@ -1,0 +1,18 @@
+.register-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.register-privacy {
+  margin: 0;
+  color: #68736a;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .register-privacy {
+    font-size: 12px;
+  }
+}

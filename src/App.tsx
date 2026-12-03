@@ -14,6 +14,18 @@ import ProductDetailPage from './pages/product-detail/ProductDetailPage';
 import PurchaseRequestPage from './pages/purchase-request/PurchaseRequestPage';
 import RequestConfirmationPage from './pages/request-confirmation/RequestConfirmationPage';
 
+import LoginPage from './pages/login/LoginPage';
+import RegisterPage from './pages/register/RegisterPage';
+
+import ProducerPanelPage from './pages/producer-panel/ProducerPanelPage';
+
+import {
+  getCurrentProducer,
+  logoutProducer,
+} from './services/authService';
+
+import type { Producer } from './types/producer';
+
 
 function App() {
 
@@ -22,6 +34,11 @@ function App() {
     () => window.location.hash || '#inicio'
   );
 
+  const [currentProducer, setCurrentProducer] =
+    useState<Producer | null>(() => getCurrentProducer());
+
+  const [registrationSuccess, setRegistrationSuccess] =
+    useState(false);
 
   // Obtener la ruta principal sin parámetros
   const routePath = route.split('?')[0];
@@ -117,6 +134,118 @@ function App() {
 
   }, [route, routePath]);
 
+  useEffect(() => {
+    if (routePath === '#productor') {
+      window.location.replace(
+        currentProducer
+          ? '#panel-productor'
+          : '#login'
+      );
+
+      return;
+    }
+
+    if (
+      routePath === '#panel-productor' &&
+      !currentProducer
+    ) {
+      window.location.replace('#login');
+
+      return;
+    }
+
+    if (
+      currentProducer &&
+      (
+        routePath === '#login' ||
+        routePath === '#registro'
+      )
+    ) {
+      window.location.replace('#panel-productor');
+    }
+  }, [routePath, currentProducer]);
+
+  const handleLogin = (producer: Producer) => {
+    setCurrentProducer(producer);
+    setRegistrationSuccess(false);
+
+    window.location.hash = '#panel-productor';
+  };
+
+  const handleRegister = () => {
+    setRegistrationSuccess(true);
+
+    window.location.hash = '#login';
+  };
+
+  const handleLogout = () => {
+    try {
+      logoutProducer();
+
+      setCurrentProducer(null);
+      setRegistrationSuccess(false);
+
+      window.location.hash = '#login';
+    } catch {
+      window.alert(
+        'No fue posible cerrar la sesión. Inténtalo nuevamente.'
+      );
+    }
+  };
+
+  // Rutas independientes del mercado
+
+  // Punto de acceso al módulo del productor
+
+  if (routePath === '#productor') {
+    return null;
+  }
+
+  // Panel del productor
+
+  if (routePath === '#panel-productor') {
+    if (!currentProducer) {
+      return null;
+    }
+
+    return (
+      <ProducerPanelPage
+        producer={currentProducer}
+        onLogout={handleLogout}
+      />
+    );
+  }
+
+  // Inicio de sesión
+
+  if (routePath === '#login') {
+    if (currentProducer) {
+      return null;
+    }
+
+    return (
+      <LoginPage
+        key={route}
+        onLogin={handleLogin}
+        registered={registrationSuccess}
+      />
+    );
+  }
+
+  // Registro
+
+  if (routePath === '#registro') {
+    if (currentProducer) {
+      return null;
+    }
+
+    return (
+      <RegisterPage
+        key={route}
+        onRegister={handleRegister}
+      />
+    );
+  }
 
   return (
     <>

@@ -1,0 +1,93 @@
+.login-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.login-demo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid #e1e8df;
+  border-radius: 14px;
+  background-color: #eaf3e7;
+}
+
+.login-demo-icon {
+  flex-shrink: 0;
+  color: #2f6b3f;
+}
+
+.login-demo-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.login-demo-content strong {
+  color: #26332a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.login-demo-content p {
+  margin: 4px 0 0;
+  color: #68736a;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.login-demo-button {
+  flex-shrink: 0;
+  padding: 10px 4px;
+  border: none;
+  background: transparent;
+  color: #2f6b3f;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-demo-button:hover {
+  text-decoration: underline;
+}
+
+.login-demo-button:focus-visible {
+  outline: 2px solid #2f6b3f;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .login-demo {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .login-demo-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .login-demo-content strong,
+  .login-demo-content p,
+  .login-demo-button {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .login-demo {
+    flex-wrap: wrap;
+  }
+
+  .login-demo-content {
+    flex-basis: calc(100% - 30px);
+  }
+
+  .login-demo-button {
+    margin-left: auto;
+  }
+}
